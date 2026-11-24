@@ -20,6 +20,3 @@ la generalidad de los atributos, por ejemplo, la clase persona, luego existe una
 especializada, por ejemplo Futbolista, el cual tiene sus propios atributos pero además 
 eso posee
 
-
-- Polimorfismo
-

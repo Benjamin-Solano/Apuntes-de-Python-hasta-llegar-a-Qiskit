@@ -1,0 +1,26 @@
+Estructuras de datos
+Este probablemente deba ser el capitulo mas largo, no por complegidad
+sin no, por la cantidad de estructuras que se pueden utilizar para 
+diferentes propositos.
+
+Para comprender cada una, sera necesario programar las funciones
+CRUD:
+
+Create : Agregar un elemento a la estructura
+Read   : Buscar y mostrar un elemento en especifico
+Update : Buscar y actualizar las propiedades de un elemento en especifico
+Delete : Buscar, eliminar y reordenar un elemento dentro de la estructura
+
+Existen 2 tipos de estructuras de datos:
+
+ - Lineales    : Son estructuras que se pueden recorrer de forma secuencial 
+                 con un orden específico sin condicionar, algunas estructuras
+                 lineales son, listas enlazadas, vectores y matrices
+
+ - No Lineales : No poseen un orden especifico de recorrido, algunas estructuras
+                 son, arboles, arboles B+, arboles binarios, grafos, diccionarios y
+                 tablas hash
+
+Las estructuas de datos sirven meramente para almacenar datos de consulta. Algunos son
+mas efectivos que otros segun la tarea que estemos buscando realizar, y para esto tenemos
+algoritmos necesarios de entender.
