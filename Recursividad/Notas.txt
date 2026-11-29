@@ -1,0 +1,11 @@
+Recursion es un tipo de algoritmo cuya caracteristica principal
+es que la funcion sea llamada por si misma, posee dos puntos 
+importantes:
+
+1. Condición base
+2. Caso recursivo
+
+Es la entrada pequeña que se responde sin volver a llamar la funcion.
+El caso recursivo es quien va reduciendo las llamadas hasta llegar al
+caso base y empezar a devolver las llamadas.
+
