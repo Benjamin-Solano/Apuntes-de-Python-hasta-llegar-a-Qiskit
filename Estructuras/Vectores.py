@@ -44,3 +44,41 @@ part[0] = 999
 print(numeros)
 print(f"Vector aparte: {part}")
 
+# CRUD BÁSICO
+# En estructuras de datos tenemos 4 operaciones basicas y necesarias
+print("\nMETODOS CRUD")
+vector2 = [1,2,3,4,5]
+print(vector2)
+
+# CREAR hace que agreguemos un elemento al vector
+def create(vector, a):
+    print(f"Agregado el valor {a}")
+    vector.append(a) # no poner "return", dado que retorna none
+create(vector2, 7)
+
+# READ permite leer un elemento del vector en x posicion
+def read(vector, pos):
+    if 0 <= pos < len(vector):
+        print(f"valor leido en la pos {pos}: {vector[pos]}")
+        return vector[pos]
+    return None
+
+# UPDATE permite buscar y actualizar un elemento dentro del vector
+def update(vector, val, pos):
+    if 0 <= pos < len(vector):
+        vector[pos] = val
+        print(f"Vector actualizado en la pos {pos} ahora posee el valor {val}")
+        return True
+    return False
+update(vector2,8,3)
+
+# DELETE permite buscar y eliminar un elemento dentro del vector
+def delete(vector, val):
+    if val in vector:
+        vector.remove(val)
+        print(f"Eliminado el valor {val}")
+    else:
+        print(f"Valor {val} no encotrado")
+delete(vector2, 2)
+
+print(f"Vector final: {vector2}")
